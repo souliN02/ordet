@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Analytics } from "@vercel/analytics/react";
+import { Analytics } from "@vercel/analytics/next";
 import { LANG_SCRIPT } from "@/lib/i18n";
 import { SAVE_KEY } from "@/lib/save";
 import { AUTHOR, SITE_URL } from "@/lib/site";
